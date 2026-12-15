@@ -1,0 +1,19 @@
+# Firmware build outputs
+firmware/fm1/build/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Host test / audio scratch
+*.wav
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/

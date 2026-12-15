@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-label="EMPTY-32 control layout on the M-VAVE FM-1 front panel">
+  <defs>
+    <style>
+      .t { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #000000; }
+      .tw { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #FFFFFF; }
+      .lbl { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-anchor: middle; }
+      .sub { font-size: 10px; font-weight: 500; text-anchor: middle; }
+      .btn-lbl { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-anchor: middle; }
+      .btn-sub { font-size: 9.5px; font-weight: 500; text-anchor: middle; }
+      .call { font-size: 12px; font-weight: 700; }
+      .call-sub { font-size: 11px; font-weight: 400; }
+    </style>
+  </defs>
+
+  <!-- Card background for light/dark README legibility -->
+  <rect x="0" y="0" width="920" height="520" rx="20" fill="#F8F0E8"/>
+
+  <!-- Chassis outline -->
+  <rect x="40" y="72" width="840" height="392" rx="28" fill="#F3E6D8" stroke="#000000" stroke-width="2.5"/>
+
+  <!-- Top callout lines for K1-K4 & left encoders -->
+  <!-- MASTER -->
+  <line x1="112" y1="98" x2="112" y2="48" stroke="#47854D" stroke-width="1.5"/>
+  <circle cx="112" cy="98" r="3" fill="#47854D"/>
+  <text x="106" y="24" class="t call" text-anchor="middle">MASTER</text>
+  <text x="106" y="39" class="t call-sub" text-anchor="middle">Unit + USB Vol</text>
+
+  <!-- SELECT -->
+  <line x1="204" y1="98" x2="204" y2="48" stroke="#47854D" stroke-width="1.5"/>
+  <circle cx="204" cy="98" r="3" fill="#47854D"/>
+  <text x="218" y="24" class="t call" text-anchor="middle">SELECT</text>
+  <text x="218" y="39" class="t call-sub" text-anchor="middle">AUTO / MT / GM</text>
+
+  <!-- K1 - K4 callouts -->
+  <line x1="516" y1="98" x2="516" y2="48" stroke="#47854D" stroke-width="1.5"/>
+  <circle cx="516" cy="98" r="3" fill="#47854D"/>
+  <text x="516" y="24" class="t call" text-anchor="middle">KNOB 1</text>
+  <text x="516" y="39" class="t call-sub" text-anchor="middle">Reverb Mode</text>
+
+  <line x1="612" y1="98" x2="612" y2="48" stroke="#47854D" stroke-width="1.5"/>
+  <circle cx="612" cy="98" r="3" fill="#47854D"/>
+  <text x="612" y="24" class="t call" text-anchor="middle">KNOB 2</text>
+  <text x="612" y="39" class="t call-sub" text-anchor="middle">Reverb Time</text>
+
+  <line x1="708" y1="98" x2="708" y2="48" stroke="#47854D" stroke-width="1.5"/>
+  <circle cx="708" cy="98" r="3" fill="#47854D"/>
+  <text x="708" y="24" class="t call" text-anchor="middle">KNOB 3</text>
+  <text x="708" y="39" class="t call-sub" text-anchor="middle">Reverb Level</text>
+
+  <line x1="804" y1="98" x2="804" y2="48" stroke="#47854D" stroke-width="1.5"/>
+  <circle cx="804" cy="98" r="3" fill="#47854D"/>
+  <text x="804" y="24" class="t call" text-anchor="middle">KNOB 4</text>
+  <text x="804" y="39" class="t call-sub" text-anchor="middle">MIDI Ch 1–16</text>
+
+  <!-- Left knobs -->
+  <!-- MASTER -->
+  <circle cx="112" cy="144" r="22" fill="#47854D" stroke="#000000" stroke-width="2"/>
+  <line x1="112" y1="144" x2="101" y2="132" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="112" y="114" class="t lbl">MASTER</text>
+
+  <!-- SELECT -->
+  <circle cx="204" cy="144" r="22" fill="#47854D" stroke="#000000" stroke-width="2"/>
+  <circle cx="204" cy="144" r="13" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="204" y="114" class="t lbl">SELECT</text>
+
+  <!-- PRESETS -->
+  <circle cx="112" cy="222" r="22" fill="#47854D" stroke="#000000" stroke-width="2"/>
+  <circle cx="112" cy="222" r="13" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="112" y="192" class="t lbl">PRESETS</text>
+  <text x="112" y="258" class="t sub">Patch / Program</text>
+
+  <!-- ALGORITHM (unused) -->
+  <circle cx="204" cy="222" r="22" fill="#F8F0E8" stroke="#000000" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="204" y="192" class="t sub">ALGORITHM</text>
+  <text x="204" y="258" class="t sub">(unused)</text>
+
+  <!-- OCT- / OCT+ -->
+  <rect x="78" y="274" width="68" height="32" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="112" y="294" class="tw btn-lbl">OCT−</text>
+  <rect x="170" y="274" width="68" height="32" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="204" y="294" class="tw btn-lbl">OCT+</text>
+  <text x="158" y="320" class="t sub">Keyboard Octave (−2 .. +2)</text>
+
+  <!-- Center LCD Display -->
+  <rect x="278" y="102" width="166" height="166" rx="14" fill="#000000"/>
+  <rect x="294" y="118" width="134" height="134" rx="4" fill="#47854D"/>
+  <text x="361" y="140" class="tw btn-lbl">EMPTY-32</text>
+  <rect x="304" y="148" width="114" height="22" rx="2" fill="#000000" opacity="0.22"/>
+  <text x="361" y="163" class="tw btn-sub">SysEx LCD Display</text>
+  <!-- Mini meter bars -->
+  <g fill="#FFFFFF">
+    <rect x="307" y="202" width="8" height="18" rx="1"/>
+    <rect x="319" y="188" width="8" height="32" rx="1"/>
+    <rect x="331" y="196" width="8" height="24" rx="1"/>
+    <rect x="343" y="182" width="8" height="38" rx="1"/>
+    <rect x="355" y="192" width="8" height="28" rx="1"/>
+    <rect x="367" y="198" width="8" height="22" rx="1"/>
+    <rect x="379" y="186" width="8" height="34" rx="1"/>
+    <rect x="391" y="206" width="8" height="14" rx="1"/>
+    <rect x="403" y="190" width="8" height="30" rx="1"/>
+  </g>
+  <text x="361" y="238" class="tw btn-sub">Live Meters &amp; Status</text>
+  <text x="361" y="290" class="t lbl">240×240 TFT</text>
+
+  <!-- Right Top Knobs K1-K4 -->
+  <g>
+    <circle cx="516" cy="144" r="21" fill="#47854D" stroke="#000000" stroke-width="2"/>
+    <circle cx="516" cy="144" r="12" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="516" y="114" class="t lbl">K1</text>
+
+    <circle cx="612" cy="144" r="21" fill="#47854D" stroke="#000000" stroke-width="2"/>
+    <circle cx="612" cy="144" r="12" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="612" y="114" class="t lbl">K2</text>
+
+    <circle cx="708" cy="144" r="21" fill="#47854D" stroke="#000000" stroke-width="2"/>
+    <circle cx="708" cy="144" r="12" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="708" y="114" class="t lbl">K3</text>
+
+    <circle cx="804" cy="144" r="21" fill="#47854D" stroke="#000000" stroke-width="2"/>
+    <circle cx="804" cy="144" r="12" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="804" y="114" class="t lbl">K4</text>
+  </g>
+
+  <!-- 2x6 Button Matrix Frame -->
+  <rect x="476" y="188" width="368" height="122" rx="12" fill="#F8F0E8" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- Row 1: FX (on), SEL (off), ENV (off), LFO (on), EDIT (on), GLO (on) -->
+  <!-- FX -->
+  <rect x="488" y="200" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="514" y="218" class="tw btn-lbl">FX</text>
+  <text x="514" y="233" class="tw btn-sub">12/64ms</text>
+
+  <!-- SEL (unmapped) -->
+  <rect x="546" y="200" width="52" height="44" rx="6" fill="#F3E6D8" stroke="#000000" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="572" y="226" class="t btn-sub">SEL</text>
+
+  <!-- ENV (unmapped) -->
+  <rect x="604" y="200" width="52" height="44" rx="6" fill="#F3E6D8" stroke="#000000" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="630" y="226" class="t btn-sub">ENV</text>
+
+  <!-- LFO -->
+  <rect x="662" y="200" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="688" y="218" class="tw btn-lbl">LFO</text>
+  <text x="688" y="233" class="tw btn-sub">LEDs</text>
+
+  <!-- EDIT -->
+  <rect x="720" y="200" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="746" y="218" class="tw btn-lbl">EDIT</text>
+  <text x="746" y="233" class="tw btn-sub">DAC FIR</text>
+
+  <!-- GLO -->
+  <rect x="778" y="200" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="804" y="218" class="tw btn-lbl">GLO</text>
+  <text x="804" y="233" class="tw btn-sub">Mode</text>
+
+  <!-- Row 2: HOME (on), SAVE (on), ARP (off), SEQ (off), PLAY (on), REC (off) -->
+  <!-- HOME -->
+  <rect x="488" y="254" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="514" y="272" class="tw btn-lbl">HOME</text>
+  <text x="514" y="287" class="tw btn-sub">Reset</text>
+
+  <!-- SAVE -->
+  <rect x="546" y="254" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="572" y="272" class="tw btn-lbl">SAVE</text>
+  <text x="572" y="287" class="tw btn-sub">5s: Rst</text>
+
+  <!-- ARP (unmapped) -->
+  <rect x="604" y="254" width="52" height="44" rx="6" fill="#F3E6D8" stroke="#000000" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="630" y="280" class="t btn-sub">ARP</text>
+
+  <!-- SEQ (unmapped) -->
+  <rect x="662" y="254" width="52" height="44" rx="6" fill="#F3E6D8" stroke="#000000" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="688" y="280" class="t btn-sub">SEQ</text>
+
+  <!-- PLAY -->
+  <rect x="720" y="254" width="52" height="44" rx="6" fill="#47854D" stroke="#000000" stroke-width="1.5"/>
+  <text x="746" y="272" class="tw btn-lbl">PLAY</text>
+  <text x="746" y="287" class="tw btn-sub">Audio</text>
+
+  <!-- REC (unmapped) -->
+  <rect x="778" y="254" width="52" height="44" rx="6" fill="#F3E6D8" stroke="#000000" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="804" y="280" class="t btn-sub">REC</text>
+
+  <!-- 27-Key Keyboard Area -->
+  <rect x="76" y="336" width="768" height="106" rx="12" fill="#F8F0E8" stroke="#000000" stroke-width="1.5"/>
+  <!-- 16 lower keys -->
+  <g fill="#F3E6D8" stroke="#000000" stroke-width="1.3">
+    <rect x="92"  y="386" width="40" height="46" rx="8"/>
+    <rect x="138" y="386" width="40" height="46" rx="8"/>
+    <rect x="184" y="386" width="40" height="46" rx="8"/>
+    <rect x="230" y="386" width="40" height="46" rx="8"/>
+    <rect x="276" y="386" width="40" height="46" rx="8"/>
+    <rect x="322" y="386" width="40" height="46" rx="8"/>
+    <rect x="368" y="386" width="40" height="46" rx="8"/>
+    <rect x="414" y="386" width="40" height="46" rx="8"/>
+    <rect x="460" y="386" width="40" height="46" rx="8"/>
+    <rect x="506" y="386" width="40" height="46" rx="8"/>
+    <rect x="552" y="386" width="40" height="46" rx="8"/>
+    <rect x="598" y="386" width="40" height="46" rx="8"/>
+    <rect x="644" y="386" width="40" height="46" rx="8"/>
+    <rect x="690" y="386" width="40" height="46" rx="8"/>
+    <rect x="736" y="386" width="40" height="46" rx="8"/>
+    <rect x="782" y="386" width="40" height="46" rx="8"/>
+  </g>
+  <!-- 11 upper (sharp/flat) keys matching F3..G5 -->
+  <g fill="#000000">
+    <rect x="115" y="346" width="32" height="36" rx="7"/>
+    <rect x="161" y="346" width="32" height="36" rx="7"/>
+    <rect x="207" y="346" width="32" height="36" rx="7"/>
+    <rect x="299" y="346" width="32" height="36" rx="7"/>
+    <rect x="345" y="346" width="32" height="36" rx="7"/>
+    <rect x="437" y="346" width="32" height="36" rx="7"/>
+    <rect x="483" y="346" width="32" height="36" rx="7"/>
+    <rect x="529" y="346" width="32" height="36" rx="7"/>
+    <rect x="621" y="346" width="32" height="36" rx="7"/>
+    <rect x="667" y="346" width="32" height="36" rx="7"/>
+    <rect x="759" y="346" width="32" height="36" rx="7"/>
+  </g>
+
+  <!-- Bottom legend -->
+  <rect x="150" y="484" width="16" height="16" rx="4" fill="#47854D" stroke="#000000" stroke-width="1.2"/>
+  <text x="174" y="497" class="t call-sub">Active EMPTY-32 control</text>
+
+  <rect x="380" y="484" width="16" height="16" rx="4" fill="#F3E6D8" stroke="#000000" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="404" y="497" class="t call-sub">Unmapped (LED stays dark)</text>
+
+  <text x="760" y="497" class="t call-sub" text-anchor="end">27-key live keyboard (F3 – G5)</text>
+</svg>
