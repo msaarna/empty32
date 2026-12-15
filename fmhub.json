@@ -1,0 +1,10 @@
+{
+  "what": "Standalone clean-room Roland MT-32 and GM/GS (SC-55-style) MIDI sound module. Dual-core LA, struck-string, formant, and compact sample synthesis with USB-MIDI, TRS MIDI IN, USB audio, playable keyboard, reverb/chorus, and automatic SysEx mode switching.",
+  "author": "Mike Saarna (RevEng)",
+  "kinds": ["synth"],
+  "devices": ["m-vave-fm-1"],
+  "cheat": "https://stuff.8bitdev.org/empty32#controls",
+  "image": "docs/img/lcd-mt32.png",
+  "color": "#5EB366",
+  "sounds": "licensed: GeneralUser GS v2.0.3 by S. Christian Collins (GeneralUser GS License v2.0) and original synthesized waveforms; no Roland ROM data"
+}
